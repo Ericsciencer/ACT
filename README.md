@@ -90,7 +90,7 @@ image, qpos, z → Transformer → â_{0:99}
 
 优化器是 AdamW，权重衰减 `1e-4`。骨干网络的学习率同样是 `1e-5`。数据划分在模型初始化之前完成，用的是写死的种子 1，所以 40 条训练、10 条验证不随 `--seed` 改变。`--seed 0` 管的是模型初始化和训练循环。
 
-更多架构细节查看文章：ACT深入浅出
+更多架构细节查看文章：[ACT深入浅出](https://blog.csdn.net/Eric005/article/details/171662976?fromshare=blogdetail&sharetype=blogdetail&sharerId=171662976&sharerefer=PC&sharesource=Eric005&sharefrom=from_link)
 
 ## 数据集
 
